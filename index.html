@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas — Odak Kalkanı | Gizlilik Politikası (Privacy Policy)</title>
+  <style>
+    :root {
+      --bg: #0f1418;
+      --surface: #171e24;
+      --surface-raised: #1e2730;
+      --border: #26313a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #58cc02;
+      --blue: #1cb0f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 24px;
+      font-size: 0.95rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(88, 204, 2, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(88, 204, 2, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    section {
+      background: var(--surface-raised);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--blue);
+    }
+    p, li {
+      color: var(--muted);
+      margin: 0 0 8px;
+      font-size: 0.96rem;
+    }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    strong { color: var(--text); }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Atlas — Odak Kalkanı (com.atlasodak.app)</div>
+    <h1>Gizlilik Politikası</h1>
+    <p class="subtitle">Son güncelleme: 2026-12-13 · Tamamen cihaz içi (on-device) çalışma</p>
+
+    <section>
+      <h2>1. Genel Bakış ve Sıfır Veri Toplama</h2>
+      <p>
+        <strong>Atlas — Odak Kalkanı</strong> ("Atlas"), kullanıcıların kısa video tüketimini ve dikkat dağınıklığını yönetmelerine yardımcı olan yerel bir dijital esenlik (digital wellbeing) uygulamasıdır. Bu politika, Atlas'ın hangi bilgileri cihaz üzerinde nasıl işlediğini açıklar.
+      </p>
+      <ul>
+        <li>Uygulama <strong>INTERNET</strong> iznine sahip değildir; geliştiriciye veya herhangi bir sunucuya veri göndermez.</li>
+        <li>Kullanıcı hesabı, reklam SDK'sı, analitik/izleme aracı veya üçüncü taraf veri paylaşımı yoktur.</li>
+        <li>Geliştirici, kullanıcılarla ilgili hiçbir kişisel veriyi toplamaz, almaz veya saklamaz.</li>
+        <li>Tüm limit ayarları, sayaçlar ve istatistikler yalnızca kullanıcının kendi cihazında saklanır.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Erişilebilirlik Servisi (AccessibilityService) Kullanımı</h2>
+      <p>
+        Atlas, uygulama içindeki açık izin beyanını gösterip kullanıcının onayını aldıktan sonra Android <strong>AccessibilityService API</strong>'sini aşağıdaki işlevler için kullanır:
+      </p>
+      <ul>
+        <li><strong>Ön plandaki uygulamayı belirlemek:</strong> Servis, tüm uygulamalarda yalnızca o an ekranda olan uygulamanın paket adını görür.</li>
+        <li><strong>Kısa video akışını algılamak:</strong> Kullanıcının sınırladığı uygulamalarda (Instagram, YouTube, TikTok, X ve kullanıcının eklediği özel uygulamalar) ekrandaki arayüz öğeleri (görünüm kimlikleri, etiketler ve görünen metinler) anlık olarak incelenir; böylece Reels, Shorts, TikTok veya X video akışına girildiği tespit edilir ve süre/video limitleri ölçülür.</li>
+        <li><strong>Sadece Sohbet (DM) Modu:</strong> Instagram'da bu mod açıkken mesajlaşma ekranına izin verilir, akış/keşfet/Reels ekranlarından geri dönülür.</li>
+        <li><strong>Kullanıcı adına eylem:</strong> Limit dolduğunda servis Geri veya Ana Ekran eylemini gerçekleştirebilir ve müdahale ekranı gösterir.</li>
+      </ul>
+      <p>
+        <strong>Gizlilik Taahhüdü:</strong> Bu inceleme yalnızca cihaz üzerinde ve bellekte, anlık olarak yapılır. Ekran içerikleri, mesajlar, parolalar veya ödeme bilgileri kaydedilmez, saklanmaz, cihaz dışına aktarılmaz ve kimseyle paylaşılmaz. Cihazda yalnızca süre ve video sayaçları gibi istatistikler tutulur.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Kullanım Verisi Erişimi (PACKAGE_USAGE_STATS)</h2>
+      <p>
+        Günlük kullanım limitlerini ölçmek ve uygulama içi haftalık odak istatistiklerini hesaplamak için Android Kullanım İstatistikleri erişimi kullanılır. Bu veriler yalnızca cihazda işlenir; günlük toplamlar cihazdaki istatistik geçmişinde tutulur ve paylaşılmaz.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Yüklü Uygulamalar Listesi</h2>
+      <p>
+        Kullanıcı "Özel Uygulama Ekle" özelliğini kullandığında, seçim yapabilmesi için cihazdaki başlatılabilir uygulamaların adı ve paket adı listelenir. Bu liste yalnızca ekranda gösterilir; kullanıcının seçtiği uygulamaların paket adları ve limitleri cihazda saklanır.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Bildirim Erişimi (NotificationListenerService — Opsiyonel)</h2>
+      <p>
+        Kullanıcı "Bildirimleri Engelle" özelliğini açtığında, yalnızca seçilen sosyal medya uygulamalarından gelen bildirimlerin gönderici paket adı kontrol edilerek bildirim kapatılır. Bildirimlerin metin veya medya içerikleri okunmaz, kaydedilmez ve paylaşılmaz.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Diğer Uygulamaların Üzerinde Gösterme ve Ses</h2>
+      <p>
+        <strong>SYSTEM_ALERT_WINDOW</strong> izni, belirlenen limit dolduğunda kullanıcının önüne farkındalık/müdahale ekranı veya hafif hatırlatma banner'ı çıkarabilmek için kullanılır. Müdahale ekranı açıkken arka plandaki video sesinin devam etmemesi için medya oynatımı duraklatılır ve ses geçici olarak kısılır; ekran kapanınca ses geri açılır.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Veri Saklama, Yedekleme, Paylaşım ve Silme</h2>
+      <ul>
+        <li>Ayarlar ve istatistikler cihazdaki yerel uygulama depolamasında (<code>SharedPreferences</code>) tutulur.</li>
+        <li><strong>Android yedeklemesi:</strong> Kullanıcı cihazında Google yedeklemesini açtıysa, Android bu ayarları (limitler, sayaçlar, takip edilen uygulamaların paket adları, odak hedefi metni) kullanıcının kendi Google hesabındaki şifreli yedeğe dahil edebilir. Bu yedekleme Google tarafından yönetilir; geliştiricinin bu verilere erişimi yoktur.</li>
+        <li><strong>Dışa/içe aktarma:</strong> Kullanıcı dilerse ayarlarını kendi seçtiği konuma JSON dosyası olarak dışa aktarabilir ve geri yükleyebilir.</li>
+        <li><strong>Başarım paylaşımı:</strong> Kullanıcı bir başarım kartını paylaşmayı seçerse, oluşturulan görsel Android paylaşım menüsü üzerinden yalnızca kullanıcının seçtiği uygulamaya iletilir.</li>
+        <li><strong>Silme:</strong> Uygulamayı kaldırmak veya Android ayarlarından uygulama verilerini temizlemek tüm yerel verileri kalıcı olarak siler.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Çocukların Gizliliği</h2>
+      <p>
+        Atlas çocuklara yönelik değildir ve 13 yaşın altındaki kişilerden bilerek veri toplamaz. Uygulama zaten hiçbir kişisel veriyi cihaz dışına aktarmaz.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Haklarınız (KVKK / GDPR)</h2>
+      <p>
+        Geliştirici hiçbir kişisel veriyi toplamadığı veya işlemediği için 6698 sayılı KVKK ve GDPR kapsamında geliştiricide tutulan bir veriniz bulunmaz. Cihazınızdaki verilerin tamamını Android Ayarları → Uygulamalar → Atlas → Depolama → Verileri temizle ile silebilir, izinleri Android Ayarları'ndan istediğiniz an geri alabilir veya uygulamayı kaldırabilirsiniz. Sorularınız için aşağıdaki iletişim adresine yazabilirsiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Politika Değişiklikleri</h2>
+      <p>
+        Bu politika güncellenirse yeni sürüm bu sayfada yayınlanır ve en üstteki "Son güncelleme" tarihi değiştirilir.
+      </p>
+    </section>
+
+    <hr />
+
+    <h2>Privacy Policy (English)</h2>
+    <section>
+      <p>
+        <strong>Atlas — Odak Kalkanı (com.atlasodak.app)</strong> is an offline, on-device digital wellbeing app. It does not declare the <code>INTERNET</code> permission, contains no ads or analytics SDKs, has no user accounts, and never transmits, collects, or shares any personal or usage data off the device. The developer receives no user data.
+      </p>
+      <ul>
+        <li><strong>AccessibilityService API:</strong> Used only with explicit user consent after an in-app prominent disclosure. The service sees which app is in the foreground (package name) across all apps. In apps the user chooses to limit (Instagram, YouTube, TikTok, X and user-added apps) it inspects on-screen interface elements (view IDs, labels and visible text) in real time to detect short-form video feeds (Reels, Shorts, TikTok, X videos), enforce the optional Instagram "DM only" mode, and measure user-configured limits. When a limit is reached it may perform Back or Home actions on the user's behalf and show an intervention screen. This inspection happens only in memory on the device; screen contents, messages and passwords are never stored, transmitted or shared. Only usage counters are kept on the device.</li>
+        <li><strong>Usage access (PACKAGE_USAGE_STATS):</strong> Used locally to measure daily app usage against user-defined limits and to build in-app weekly statistics.</li>
+        <li><strong>Installed apps:</strong> When the user adds a custom app to limit, launchable apps are listed on screen; only the user's selections are stored locally.</li>
+        <li><strong>Notification access (optional):</strong> When enabled, dismisses notifications from user-selected apps based on the sender package name only. Notification content is not read or stored.</li>
+        <li><strong>Display over other apps:</strong> Shows the intervention screen or a gentle banner. While it is shown, background media is paused and muted temporarily.</li>
+        <li><strong>Storage and backup:</strong> Settings and statistics are stored locally. If the user has enabled Google backup on their device, Android may include these settings in the user's own encrypted Google account backup, which is managed by Google. Users can export/import settings as a JSON file and share achievement images through the Android share sheet at their own choice. Uninstalling the app or clearing its data deletes everything.</li>
+        <li><strong>Children:</strong> The app is not directed to children under 13 and collects no personal data.</li>
+        <li><strong>Your rights (GDPR):</strong> Because the developer holds no personal data, there is nothing to access, correct or delete on the developer's side; all data stays on your device under your control.</li>
+        <li><strong>Changes:</strong> Updates to this policy are published on this page with a new "last updated" date.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Geliştirici / Developer: Atlas — Odak Kalkanı<br />
+      İletişim / Contact: <a href="mailto:erendeniz0606@gmail.com" style="color: var(--blue);">erendeniz0606@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
