@@ -101,7 +101,8 @@
       <ul>
         <li>Uygulama <strong>INTERNET</strong> iznine sahip değildir; geliştiriciye veya herhangi bir sunucuya veri göndermez.</li>
         <li>Kullanıcı hesabı, reklam SDK'sı, analitik/izleme aracı veya üçüncü taraf veri paylaşımı yoktur.</li>
-        <li>Geliştirici, kullanıcılarla ilgili hiçbir kişisel veriyi toplamaz, almaz veya saklamaz.</li>
+        <li>Geliştirici, uygulama üzerinden kullanıcılarla ilgili hiçbir kişisel veriyi otomatik olarak toplamaz, almaz veya saklamaz.</li>
+        <li><strong>Geri bildirim e-postası istisnası:</strong> Ayarlar'daki "Geri bildirim gönder" seçeneği, cihazındaki e-posta uygulamasını cihaz modeli, Android sürümü ve uygulama sürümüyle önceden doldurulmuş olarak açar. Bize e-posta gönderirsen e-posta adresin, mesajın ve eklenen cihaz/sürüm bilgisi yalnızca sana yanıt vermek için kullanılır, üçüncü taraflarla paylaşılmaz.</li>
         <li>Tüm limit ayarları, sayaçlar ve istatistikler yalnızca kullanıcının kendi cihazında saklanır.</li>
       </ul>
     </section>
@@ -154,10 +155,11 @@
       <h2>7. Veri Saklama, Yedekleme, Paylaşım ve Silme</h2>
       <ul>
         <li>Ayarlar ve istatistikler cihazdaki yerel uygulama depolamasında (<code>SharedPreferences</code>) tutulur.</li>
-        <li><strong>Android yedeklemesi:</strong> Kullanıcı cihazında Google yedeklemesini açtıysa, Android bu ayarları (limitler, sayaçlar, takip edilen uygulamaların paket adları, odak hedefi metni) kullanıcının kendi Google hesabındaki şifreli yedeğe dahil edebilir. Bu yedekleme Google tarafından yönetilir; geliştiricinin bu verilere erişimi yoktur.</li>
+        <li><strong>Saklama süresi:</strong> Günlük kullanım geçmişi cihazda yalnızca son 30 gün boyunca tutulur (daha eski günlük kayıtlar otomatik olarak temizlenir). Ayarlar, limitler ve özet sayaçlar ise uygulama kaldırılana veya uygulama verileri sıfırlanana kadar cihazda saklanır.</li>
+        <li><strong>Android yedeklemesi:</strong> Cihazında Android'in otomatik Google yedeği açıksa, uygulama ayarların ve istatistiklerin (limitler, sayaçlar, takip edilen uygulamaların paket adları, odak hedefi metni) Android'in yedekleme altyapısıyla, cihaz destekliyorsa şifreli olarak, kullanıcının kendi Google hesabına yedeklenebilir. Bu yedekleme Google'ın yedekleme hizmetiyle yapılır; geliştiricinin bu verilere erişimi yoktur.</li>
         <li><strong>Dışa/içe aktarma:</strong> Kullanıcı dilerse ayarlarını kendi seçtiği konuma JSON dosyası olarak dışa aktarabilir ve geri yükleyebilir.</li>
         <li><strong>Başarım paylaşımı:</strong> Kullanıcı bir başarım kartını paylaşmayı seçerse, oluşturulan görsel Android paylaşım menüsü üzerinden yalnızca kullanıcının seçtiği uygulamaya iletilir.</li>
-        <li><strong>Silme:</strong> Uygulamayı kaldırmak veya Android ayarlarından uygulama verilerini temizlemek tüm yerel verileri kalıcı olarak siler.</li>
+        <li><strong>Silme:</strong> Uygulamayı kaldırmak veya Android ayarlarından uygulama verilerini temizlemek tüm yerel verileri kalıcı olarak siler. Cihazında Android'in otomatik Google yedeği açıksa ayarların kendi Google hesabında yedeklenmiş olabilir.</li>
       </ul>
     </section>
 
@@ -171,7 +173,7 @@
     <section>
       <h2>9. Haklarınız (KVKK / GDPR)</h2>
       <p>
-        Geliştirici hiçbir kişisel veriyi toplamadığı veya işlemediği için 6698 sayılı KVKK ve GDPR kapsamında geliştiricide tutulan bir veriniz bulunmaz. Cihazınızdaki verilerin tamamını Android Ayarları → Uygulamalar → Atlas → Depolama → Verileri temizle ile silebilir, izinleri Android Ayarları'ndan istediğiniz an geri alabilir veya uygulamayı kaldırabilirsiniz. Sorularınız için aşağıdaki iletişim adresine yazabilirsiniz.
+        Uygulama üzerinden geliştiriciye hiçbir kişisel veri aktarılmadığı için 6698 sayılı KVKK ve GDPR kapsamında geliştiricide tutulan bir uygulama veriniz bulunmaz (bize e-posta ile ulaşırsanız yalnızca yazışmanız yanıt vermek amacıyla işlenir). Cihazınızdaki verilerin tamamını Android Ayarları → Uygulamalar → Atlas → Depolama → Verileri temizle ile silebilir, izinleri Android Ayarları'ndan istediğiniz an geri alabilir veya uygulamayı kaldırabilirsiniz. Sorularınız için aşağıdaki iletişim adresine yazabilirsiniz.
       </p>
     </section>
 
@@ -185,19 +187,21 @@
     <hr />
 
     <h2>Privacy Policy (English)</h2>
+    <p class="subtitle">Last updated: 2026-12-13 · Fully on-device operation</p>
     <section>
       <p>
-        <strong>Atlas — Odak Kalkanı (com.atlasodak.app)</strong> is an offline, on-device digital wellbeing app. It does not declare the <code>INTERNET</code> permission, contains no ads or analytics SDKs, has no user accounts, and never transmits, collects, or shares any personal or usage data off the device. The developer receives no user data.
+        <strong>Atlas — Odak Kalkanı (com.atlasodak.app)</strong> is an offline, on-device digital wellbeing app. It does not declare the <code>INTERNET</code> permission, contains no ads or analytics SDKs, has no user accounts, and never transmits, collects, or shares any personal or usage data off the device. The developer receives no user data from the app.
       </p>
       <ul>
+        <li><strong>Feedback email (optional):</strong> Choosing "Send feedback" in Settings opens your email app pre-filled with your device model, Android version, and app version. If you send us an email, your email address, message, and the included device/version details are used solely to reply to you and are never shared with third parties.</li>
         <li><strong>AccessibilityService API:</strong> Used only with explicit user consent after an in-app prominent disclosure. The service sees which app is in the foreground (package name) across all apps. In apps the user chooses to limit (Instagram, YouTube, TikTok, X and user-added apps) it inspects on-screen interface elements (view IDs, labels and visible text) in real time to detect short-form video feeds (Reels, Shorts, TikTok, X videos), enforce the optional Instagram "DM only" mode, and measure user-configured limits. When a limit is reached it may perform Back or Home actions on the user's behalf and show an intervention screen. This inspection happens only in memory on the device; screen contents, messages and passwords are never stored, transmitted or shared. Only usage counters are kept on the device.</li>
         <li><strong>Usage access (PACKAGE_USAGE_STATS):</strong> Used locally to measure daily app usage against user-defined limits and to build in-app weekly statistics.</li>
         <li><strong>Installed apps:</strong> When the user adds a custom app to limit, launchable apps are listed on screen; only the user's selections are stored locally.</li>
         <li><strong>Notification access (optional):</strong> When enabled, dismisses notifications from user-selected apps based on the sender package name only. Notification content is not read or stored.</li>
         <li><strong>Display over other apps:</strong> Shows the intervention screen or a gentle banner. While it is shown, background media is paused and muted temporarily.</li>
-        <li><strong>Storage and backup:</strong> Settings and statistics are stored locally. If the user has enabled Google backup on their device, Android may include these settings in the user's own encrypted Google account backup, which is managed by Google. Users can export/import settings as a JSON file and share achievement images through the Android share sheet at their own choice. Uninstalling the app or clearing its data deletes everything.</li>
+        <li><strong>Storage, retention and backup:</strong> Settings and statistics are stored locally on the device. Daily usage history is kept for the last 30 days (older daily records are automatically pruned); other settings and summary counters remain on the device until you uninstall the app or clear its data. If Android's automatic Google backup is enabled on your device, your settings and statistics may be backed up to your own Google account via Android's backup infrastructure (encrypted where supported by the device). This backup is handled by Google's backup service and the developer cannot access it. Users can export/import settings as a JSON file and share achievement images through the Android share sheet at their own choice. Uninstalling the app or clearing its data permanently deletes all local data (a backup copy may remain in your own Google account if automatic Google backup is enabled).</li>
         <li><strong>Children:</strong> The app is not directed to children under 13 and collects no personal data.</li>
-        <li><strong>Your rights (GDPR):</strong> Because the developer holds no personal data, there is nothing to access, correct or delete on the developer's side; all data stays on your device under your control.</li>
+        <li><strong>Your rights (GDPR):</strong> Because the app transmits no personal data to the developer, there is nothing to access, correct or delete on the developer's side (if you contact us by email, your message is used only to reply to you); all app data stays on your device under your control.</li>
         <li><strong>Changes:</strong> Updates to this policy are published on this page with a new "last updated" date.</li>
       </ul>
     </section>
